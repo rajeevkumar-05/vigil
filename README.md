@@ -2,7 +2,7 @@
 
 **When the mobile network is gone, Vigil turns a trapped person's phone into a Bluetooth beacon that rescuers can find, triage and make ring loudly — and it still helps find people who don't have the app.**
 
-Offline Android app (Kotlin + Jetpack Compose). No internet, no SIM, no servers: works in **Airplane Mode with Bluetooth on**.
+An Offline Android app (Kotlin + Jetpack Compose). No internet, no SIM, no servers: works in **Airplane Mode with Bluetooth on**.
 
 > Prototype built for a hackathon. Not a replacement for emergency services.
 
@@ -114,6 +114,7 @@ removed_features/   Prototyped but cut to keep the app focused (team sharing, se
 - Bluetooth must be on; the survivor needs the app for the full experience (*Any device* and *Listen* cover people without it).
 - Distance, direction and fall detection are estimates.
 - **Prototype security:** the rescuer signing key is inside the app; a real deployment keeps it only on rescue-team devices.
+- In an Urban environment where there are debris and thick concrete walls the signal can become very weak, so one need to navigate very close to the source to detect the device.
 
 ## What's next
 Multi-hop BLE mesh relaying between survivors' phones · barometer-based "≈ 3 m below you" · rescue-team coordination map (prototyped in `removed_features/`) · iOS app.
