@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Single-colour lighthouse for Android 13+ "themed icons" (the system tints it). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#66FFFFFF" android:pathData="M60,44 L86,34 L86,54 Z" />
+    <path android:fillColor="#66FFFFFF" android:pathData="M48,44 L22,34 L22,54 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M47,80 L50,49 L58,49 L61,80 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M47,39 L61,39 L61,49 L47,49 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M46,39 L54,31 L62,39 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M38,80 L70,80 L70,85 L38,85 Z" />
+</vector>

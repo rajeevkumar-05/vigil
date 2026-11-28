@@ -1,0 +1,23 @@
+# Android Studio / Gradle
+.gradle/
+build/
+app/build/
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Built apps go in GitHub Releases, not the repo
+*.apk
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Private planning notes (kept on this computer only)
+PITCH_REPORT.md
+VIDEO_PROMPT.md
+DEVPOST_DRAFT.md

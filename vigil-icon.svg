@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <!-- Vigil app icon: lighthouse (same shapes as the Android adaptive icon), for Devpost / GitHub -->
+  <rect width="108" height="108" rx="24" fill="#14163D"/>
+  <path d="M60,44 L86,34 L86,54 Z" fill="#FFD36B" fill-opacity="0.6"/>
+  <path d="M48,44 L22,34 L22,54 Z" fill="#FFD36B" fill-opacity="0.6"/>
+  <path d="M47,80 L50,49 L58,49 L61,80 Z" fill="#FFFFFF"/>
+  <path d="M48.6,62 L59.4,62 L59.9,67 L48.1,67 Z" fill="#E0233F"/>
+  <path d="M49,39 L59,39 Q61,39 61,41 L61,49 L47,49 L47,41 Q47,39 49,39 Z" fill="#F4A51C"/>
+  <path d="M46,39 L54,31 L62,39 Z" fill="#FFFFFF"/>
+  <rect x="38" y="80" width="32" height="5" rx="2" fill="#FFFFFF"/>
+</svg>
